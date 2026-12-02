@@ -2,12 +2,12 @@
 
 Python recipes for every US location of the chains people visit: restaurants, cafes, gas stations, pharmacies, banks, ATMs, gyms and more, kept by [SpecStream](https://specstream.ai/data/store-locations?src=gh-store-locations), the live web data engine. Each row carries the brand, address, city, state, ZIP, opening hours, category, the brand's Wikidata ID and the brand's own store page it was read from. Standard library only, no key for the free sample.
 
-| Dataset | Lists | Rows on December 2, 2026 | Cut by | Page |
+| Dataset | On December 2, 2026 | Lists | Cut by | Page |
 |---|---|---|---|---|
-| Store locations | 16,670 | 4,989,280 | brand, brand in a state or city, category, category in a state, city, state | [/data/store-locations](https://specstream.ai/data/store-locations) |
-| Chain locations by city | 11,529 | 933,009 | city, category in a city, brand in a city | [/data/chain-locations](https://specstream.ai/data/chain-locations) |
+| Store locations | 1,065,546 locations of 1,451 brands | 16,670 | brand, brand in a state or city, category, category in a state, city, state | [/data/store-locations](https://specstream.ai/data/store-locations) |
+| Chain locations by city | 744,273 locations of 1,117 brands in 5,605 cities | 11,529 | city, category in a city, brand in a city | [/data/chain-locations](https://specstream.ai/data/chain-locations) |
 
-Every list is read from the All the Places run of November 14, 2026, which reads each brand's store locator. Each recipe prints its list's live count first, so you see today's number.
+Every list is read from the All the Places run of November 14, 2026, which reads each brand's store locator. A location shows up in several lists (its brand, its city, its state, its category), so the lists add up to more rows than there are locations. Each recipe prints its list's live count first, so you see today's number.
 
 ## Run
 
